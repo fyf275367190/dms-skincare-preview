@@ -1,0 +1,137 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>缔美诗 · 官网管理</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f3;color:#342c2c;font:14px/1.65 "Microsoft YaHei",sans-serif;--w:#782d3a;--line:#e8e2de;--muted:#817573}button,input,textarea{font:inherit;color:inherit}a,button{color:inherit;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}a:hover,button:hover{color:var(--w)}[hidden]{display:none!important}h1,h2,p{margin:0}h1{font: bold 28px SimSun,serif;letter-spacing:2px}p,small,output{color:var(--muted)}.row,.logo,header,.bar,summary,.upload{display:flex;align-items:center;gap:14px}.logo{font:34px Georgia;letter-spacing:-2px}.logo span{font:16px SimSun;letter-spacing:3px;border-left:1px solid;padding-left:13px}.primary{background:var(--w);color:white;border-radius:7px;padding:11px 22px}.primary:hover{background:#59202b;color:white}button:disabled{opacity:.55;cursor:wait}
+#login{display:grid;grid-template-columns:54% 46%;min-height:100dvh;background:#fffdf9}.cover{background:linear-gradient(180deg,#25151650,transparent 45%,#291315be),url(../media/4.webp) center 69%/cover;color:white;padding:7vh 5vw;display:flex;flex-direction:column;justify-content:space-between}.cover strong{font:36px SimSun;letter-spacing:5px}.kicker{font:12px Georgia;letter-spacing:3px;margin-bottom:18px}.side{display:grid;place-items:center;padding:32px;position:relative}.side>a{position:absolute;right:8%;top:5%;color:var(--w)}form{width:min(100%,360px)}form h1{font-size:34px;margin-bottom:14px}form .kicker,.logo,.count,#error{color:var(--w)}.cover .logo{color:white}form label{margin-top:36px}.pass{position:relative}.pass button{position:absolute;right:15px;top:19px;color:var(--w)}.pass input{padding:14px 60px 14px 14px}form .primary{width:100%;padding:14px;font-size:16px;letter-spacing:3px}#error{min-height:34px}
+aside{position:fixed;inset:0 auto 0 0;width:235px;background:#fffdfa;border-right:1px solid var(--line);padding:28px 16px;overflow:auto}aside .logo{margin:0 12px 30px}aside small{display:block;margin:24px 14px 8px;letter-spacing:2px}nav button{display:flex;align-items:center;gap:14px;text-align:left;padding:11px 14px;width:100%;border-radius:7px;color:#655957;margin:3px 0}nav button.on{background:#f4e8e7;color:var(--w);font-weight:bold}nav button:hover{background:#f8f2ee}svg{width:18px;height:18px}#work{margin-left:235px}header{position:sticky;top:0;z-index:2;background:#fffdfa;border-bottom:1px solid var(--line);padding:15px 4vw;gap:24px}header a{margin-right:auto}header button:last-child{border-left:1px solid var(--line);padding-left:20px}main{max-width:1160px;margin:auto;padding:42px 4vw 80px}.bar{justify-content:space-between;margin-bottom:26px}.bar p{margin-top:10px}.outline,.upload{border:1px solid #d8c4c3;color:var(--w);background:white;padding:9px 15px;border-radius:7px;white-space:nowrap}.outline:hover,.upload:hover{background:#faf1ef}details,.card{background:white;border:1px solid var(--line);border-radius:12px;margin-bottom:16px;box-shadow:0 3px 10px #39202004}summary{padding:16px 24px;cursor:pointer;list-style:none;font-weight:bold;font-size:16px;overflow-wrap:anywhere}summary::-webkit-details-marker{display:none}summary:after{content:"⌄";margin-left:auto;color:var(--muted)}details[open] summary:after{transform:rotate(180deg)}summary img{width:76px;height:48px;object-fit:cover;border-radius:5px}.count{font:italic 18px Georgia}details[open] summary{border-bottom:1px solid var(--line)}.card,.fields{display:grid;gap:20px;padding:26px;grid-template-columns:1fr 1fr}.fields.photo{grid-template-columns:38% 1fr}.fields:not(.photo),.wide{grid-column:1/-1;grid-template-columns:1fr}label{display:block;font-weight:500;min-width:0}input,textarea{border:1px solid #ded7d3;border-radius:7px;padding:10px 13px;display:block;width:100%;margin-top:7px;outline-color:var(--w);background:#fffefc;font-weight:400}textarea{height:126px;resize:vertical}.media img{width:100%;height:188px;display:block;object-fit:contain;background:#f5f1ed;margin:7px 0 12px;border-radius:7px}.media{grid-row:1/4}.upload{display:inline-flex;cursor:pointer;padding:6px 14px;font-size:13px}.upload input{display:none}.actions{padding:0 26px 20px;justify-content:flex-end;color:#776765}.actions button:last-child{color:var(--w)}#menu{display:none}.dirty{color:var(--w)}
+@media(max-width:850px){#login{grid-template-columns:1fr;grid-template-rows:26vh auto}.cover{padding:26px;background-position:center 75%}.cover div:last-child{display:none}.side{align-items:start;padding-top:72px}aside{display:none;z-index:5;box-shadow:0 0 0 100vw #27151566}aside.open{display:block}#work{margin:0}#menu{display:block}header{gap:12px;font-size:13px}header .primary{padding:9px 12px}header button:last-child{padding-left:9px}.fields.photo,.card{grid-template-columns:1fr}.media{grid-row:auto}.fields,.card,summary{padding:16px}main{padding-top:24px}h1{font-size:23px}.bar{align-items:flex-start}.bar p{font-size:13px}output{font-size:11px;max-width:6em}summary{font-size:14px;gap:9px}summary img{width:50px;height:40px}}
+@media(min-width:851px){.fields.photo .media{grid-column:1;grid-row:1/3}.fields.photo label.wide{grid-column:2}.fields.photo{align-items:start}.fields.photo textarea{height:145px}.card .media{grid-row:auto}.card{align-items:start}} </style>
+<div id="login"><div class="cover"><div class="logo">DMS<span>缔美诗</span></div><div><div class="kicker">DMS SKINCARE LAB</div><strong>缔美诗 · 科学美肌</strong></div></div>
+<div class="side"><a href="../" target="_blank">查看官网 ↗</a><form><div class="kicker">DMS / ADMIN</div><h1>官网管理中心</h1><p>验收体验 · 请输入演示码 <b>DMS888</b><br>修改仅保存在当前浏览器，不影响公开官网。</p>
+<label for="pw">演示码</label><div class="pass"><input id="pw" type="password" autocomplete="off" required placeholder="请输入演示码"><button type="button" id="eye">显示</button></div><div id="error" role="alert"></div><button class="primary">登录管理后台</button></form></div></div>
+<div id="work" hidden><aside><div class="logo">DMS<span>官网管理</span></div><nav></nav></aside>
+<header><button id="menu" aria-label="管理菜单">☰</button><a href="./preview.html" target="_blank">查看效果 ↗</a><output></output><button class="primary" id="save">保存预览</button><button onclick="location.reload()">退出</button></header>
+<main><div class="bar"><div><h1 id="title"></h1><p id="hint"></p></div><button class="outline" id="new">＋ 新增</button></div><div id="editor"></div></main></div>
+<script src="store.js"></script><script>
+const $=s=>document.querySelector(s)
+let password,data,uploads=0,dirty=false
+async function api(path,body){
+ if(password.toUpperCase()!=='DMS888')throw Error('演示码有误，请输入 DMS888')
+ if(!body)return JSON.stringify(await store())
+ if(path==='upload'){
+ if(!['image/jpeg','image/png','image/webp'].includes(body.type)||body.size>8388608)throw Error('请选择 8 MB 以内的 JPG、PNG 或 WebP 图片')
+ return new Promise((ok,fail)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>fail(Error('图片读取失败'));r.readAsDataURL(body)})
+ }
+ const draft=JSON.parse(body,(k,v)=>{if(typeof v==='string'&&!v.trim())throw Error('请补充空白内容');return v})
+ await store(draft)
+ return '已保存'
+}
+function add(parent,tag,text,cls){const el=document.createElement(tag);el.textContent=text||'';if(cls)el.className=cls;parent.append(el);return el}
+function change(){dirty=true;$('output').className='dirty';$('output').textContent='未保存'}
+function field(root,obj,key,update){
+ const v=obj[key],pic=['图片','微信','介绍图片','特色配图'].includes(key)
+ const label=add(root,pic?'div':'label',key==='微信'?'微信二维码':key)
+ if(pic){
+ label.className='media'
+ const img=add(label,'img');img.src=v
+ const pick=add(label,'label','更换图片','upload'),input=add(pick,'input')
+ input.type='file';input.accept='image/jpeg,image/png,image/webp'
+ input.onchange=async()=>{
+ if(!input.files.length)return
+ uploads++;input.disabled=true;pick.firstChild.textContent='上传中…'
+ try{img.src=obj[key]=await api('upload',input.files[0]);change();update?.()}
+ catch(e){alert(e.message)}finally{uploads--;input.disabled=false;pick.firstChild.textContent='更换图片';input.value=''}
+ }
+ }else{
+ const long=['介绍','正文','服务人群简介','合作介绍','说明','地址'].includes(key)
+ if(long)label.className='wide'
+ const input=add(label,long?'textarea':'input');input.value=v
+ input.oninput=()=>{obj[key]=input.value;change();update?.()}
+ }
+}
+const paths=[
+'M3 4h18v16H3z M3 16l6-6 5 5 3-3 4 4 M16 8h1',
+'M4 5h16v14H4z M8 9h8 M8 13h5',
+'M3 9l9-6 9 6v12H3z M9 21v-8h6v8',
+'M4 6h16 M4 12h16 M4 18h16',
+'M5 3h14v18H5z M9 8h6 M9 12h6 M9 16h4']
+function start(){
+ const nav=$('nav'),editor=$('#editor')
+ function page(name,icon,hint,keys,list,group){
+ const btn=add(nav,'button')
+ btn.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[icon]+'"/></svg>'
+ const caption=add(btn,'span',name)
+ btn.onclick=()=>{
+ if(uploads)return alert('请等待图片上传完成')
+ $('aside').classList.remove('open')
+ nav.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===btn))
+ $('#title').textContent=caption.textContent
+ $('#hint').textContent=hint
+ $('#new').hidden=!list
+ function draw(open=0){
+ editor.replaceChildren()
+ if(keys||group){
+ const card=add(editor,'div','','card')
+ if(group)field(card,group,'名称',()=>caption.textContent=$('#title').textContent=group.名称||name)
+ else keys.forEach(k=>field(card,data,k))
+ }
+ list?.forEach((o,i)=>{
+ const box=add(editor,'details');box.open=i===open
+ const line=add(box,'summary');add(line,'span',String(i+1).padStart(2,'0'),'count')
+ const thumb=o.图片?add(line,'img'):null,title=add(line,'span')
+ function sync(){title.textContent=o.标题||'未命名';if(thumb)thumb.src=o.图片}
+ sync()
+ const fields=add(box,'div','',o.图片?'fields photo':'fields')
+ Object.keys(o).forEach(k=>field(fields,o,k,sync))
+ const actions=add(box,'div','','row actions')
+ if(!group)for(const delta of [-1,1]){
+ const j=i+delta;if(!list[j])continue
+ add(actions,'button',delta<0?'↑ 上移':'↓ 下移').onclick=()=>{
+ if(uploads)return alert('请等待上传完成')
+ ;[list[i],list[j]]=[list[j],list[i]];change();draw(j)
+ }
+ }
+ if(list.length>1&&!(group===data.栏目[0]&&i<6))add(actions,'button','删除').onclick=()=>{
+ if(uploads)return alert('请等待上传完成')
+ if(confirm('删除这一项？'+(group?'后续词条的链接序号会改变。':''))){list.splice(i,1);change();draw(Math.max(0,i-1))}
+ }
+ })
+ }
+ $('#new').onclick=()=>{
+ if(uploads)return alert('请等待上传完成')
+ const item={...list[0]};for(const k in item)if(k!=='图片')item[k]=''
+ list.push(item);change();draw(list.length-1);editor.lastChild.querySelector('input:not([type=file])')?.focus()
+ }
+ draw();window.scrollTo(0,0)
+ }
+ }
+ add(nav,'small','验收版 · 仅本机保存')
+ page('首页轮播',0,'每 5 秒自动切换，首张图片将优先展示。',null,data.轮播)
+ page('品牌介绍',1,'管理页眉标识、首页介绍与护理特色配图。',['品牌','副标','标识','介绍标题','介绍','介绍图片','特色配图','服务人群简介','合作介绍'])
+ page('门店信息',2,'更新联系电话、营业时间、地址与微信二维码。',['电话','营业时间','地址','微信'])
+ page('门店环境',0,'顾客可在官网点击照片查看大图。',null,data.环境)
+ page('品牌图集',0,'推荐使用文字清晰的原版宣传图。',null,data.品牌图集)
+ page('服务细节',3,'编辑首页服务细节的标题和说明。',null,data.服务细节)
+ add(nav,'small','内容栏目与页脚')
+ data.栏目.forEach(g=>page(g.名称,4,'栏目与词条同步显示在官网页脚。点击条目编辑详情。',null,g.词条,g))
+ add(nav,'button','恢复初始内容').onclick=async()=>{
+ if(confirm('清除本浏览器内全部试改内容？')){await store(null);dirty=false;location.reload()}
+ }
+ nav.querySelector('button').click()
+}
+$('#menu').onclick=()=>$('aside').classList.toggle('open')
+document.addEventListener('click',e=>{if(!e.target.closest('aside,#menu'))$('aside').classList.remove('open')})
+$('#eye').onclick=()=>{const pw=$('#pw');pw.type=pw.type==='password'?'text':'password';$('#eye').textContent=pw.type==='password'?'显示':'隐藏'}
+$('form').onsubmit=async e=>{
+ e.preventDefault();password=$('#pw').value.trim();$('form .primary').disabled=true
+ try{data=JSON.parse(await api('site'));start();$('#login').remove();$('#work').hidden=false}
+ catch(e){$('#error').textContent=e.message;$('form .primary').disabled=false}
+}
+$('#save').onclick=async()=>{
+ if(uploads)return alert('请等待图片上传完成')
+ $('#save').disabled=true
+ try{const snapshot=JSON.stringify(data);const result=await api('site',snapshot);if(snapshot===JSON.stringify(data)){dirty=false;$('output').className='';$('output').textContent=result}}
+ catch(e){alert(e.message)}finally{$('#save').disabled=false}
+}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+</script></html>
+
