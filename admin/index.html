@@ -23,7 +23,7 @@ async function api(path,body){
  }
  const draft=JSON.parse(body,(k,v)=>{if(typeof v==='string'&&!v.trim())throw Error('请补充空白内容');return v})
  await store(draft)
- location.href='./preview.html'
+ dirty=false;location.href='./preview.html'
  return '已保存'
 }
 function add(parent,tag,text,cls){const el=document.createElement(tag);el.textContent=text||'';if(cls)el.className=cls;parent.append(el);return el}
