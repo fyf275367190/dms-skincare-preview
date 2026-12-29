@@ -15,3 +15,5 @@ section:not(.hero),main,footer{padding:80px 0}.split{display:grid;grid-template-
 #play{font:15px Arial}.slide{transition:opacity .65s,visibility 0s .65s}.slide.active{transition-delay:0s}
 @media(prefers-reduced-motion:reduce){.slide{transition:none}}
 @media(max-width:420px){#counter{gap:8px}#counter i{width:65px}.controls{gap:9px}}
+.gallery{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.gallery button{flex:1 1 26%}.gallery button:nth-child(2){flex:0 1 21%}.gallery img{max-height:340px}
+@media(max-width:600px){.gallery button{width:100%}}
