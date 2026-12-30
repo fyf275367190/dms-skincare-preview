@@ -17,7 +17,7 @@ ${d.轮播.map((a,i)=>`<div class="slide ${i?'':'active'}"><img src="${a.图片}
 <section class="wrap" id="features">
 <div class="featurepic"><img loading="lazy" src="${d.特色配图}" alt="门店护理实拍"></div>
 <div>${heading('OUR APPROACH',group[5].名称)}
-${group[5].词条.map((a,j)=>`<a class="point" href="${url(5,j)}"><span>${String(j+1).padStart(2,'0')}</span><div><h3>${a.标题}</h3><p>${a.正文}</p></div><span>↗</span></a>`).join('')}</div></section>
+${group[5].词条.map((a,j)=>`<a class="point" href="${url(5,j)}"><span>${j===0?'1':String(j+1).padStart(2,'0')}</span><div><h3>${a.标题}</h3><p>${a.正文}</p></div><span>↗</span></a>`).join('')}</div></section>
 <section class="wrap split" id="about"><div>${heading('ABOUT US',d.介绍标题)}<p>${d.介绍}</p><a class="more" href="./preview.html?page=/read/0/0">品牌故事　⟶</a> <a class="more" href="./preview.html?page=/read/0/5">跨城到店　⟶</a><p>${d.服务人群简介}</p><a href="./preview.html?page=/read/0/1" class="more">服务人群　⟶</a></div><img src="${d.介绍图片}" alt="门店前台"></section>
 <section id="care"><div class="wrap">${heading('SKIN CONCERNS',group[1].名称)}<p>以下为常见肌肤困扰，门店提供日常美容护理，疾病诊疗请咨询皮肤科医生。</p><a class="more" href="#beauty">查看${group[4].名称} ↓</a><div class="grid">${group[1].词条.map((a,j)=>`<a href="${url(1,j)}"><img loading="lazy" src="${a.图片}" alt="${a.标题}"><b>↗</b>${a.标题}</a>`).join('')}</div></div></section>
 <section id="beauty" class="wrap">${heading('SKIN CARE',group[4].名称)}<div class="grid posters">${group[4].词条.map((a,j)=>`<a href="${url(4,j)}"><img loading="lazy" src="${a.图片}" alt="${a.标题}"><b>↗</b>${a.标题}</a>`).join('')}</div></section>
@@ -64,6 +64,6 @@ store().then(v=>{
  document.open()
  document.write(html.replace('</body>','<a href="./" style="position:fixed;z-index:8;bottom:12px;right:12px;background:#672534;color:white;padding:7px 13px;border-radius:6px;font-size:13px">验收预览 · 返回后台</a></body>'))
  document.close()
- window.addEventListener('storage',e=>{if(e.key==='dms-draft-v2')location.reload()})
+ window.addEventListener('storage',e=>{if(e.key==='dms-draft-v3')location.reload()})
  if(location.hash)requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView())
 }).catch(()=>document.body.textContent='预览加载失败，请允许浏览器保存网站数据。')
