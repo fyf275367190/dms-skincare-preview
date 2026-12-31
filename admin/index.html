@@ -11,7 +11,7 @@ aside{position:fixed;inset:0 auto 0 0;width:235px;background:#fffdfa;border-righ
 <div id="work" hidden><aside><div class="logo">DMS<span>官网管理</span></div><nav></nav></aside>
 <header><button id="menu" aria-label="管理菜单">☰</button><a href="./preview.html" target="_blank">查看效果 ↗</a><output></output><button class="primary" id="save">保存并查看</button><button onclick="sessionStorage.removeItem('dms-demo');location.reload()">退出</button></header>
 <main><div class="bar"><div><h1 id="title"></h1><p id="hint"></p></div><button class="outline" id="new">＋ 新增</button></div><div id="editor"></div></main></div>
-<script src="store.js?v=3"></script><script>
+<script src="store.js?v=4"></script><script>
 const $=s=>document.querySelector(s)
 let password,data,uploads=0,dirty=false
 async function api(path,body){
